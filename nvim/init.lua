@@ -1,0 +1,7 @@
+require("core.settings")
+require("core.keybinds")
+require("core.lsp")
+require("packages.pack")
+require("packages.nvim-ts")
+require("packages.telescope")
+require("packages.fugitive")

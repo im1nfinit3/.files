@@ -1,0 +1,16 @@
+# ~/.config/alacritty/alacritty.toml
+
+general.import = [
+	"~/.config/alacritty/colors.toml",
+]
+
+[window]
+padding = { x = 5, y = 5 }
+opacity = 0.80
+blur = true
+dynamic_title = true
+
+[font]
+normal = { family = "Hurmit Nerd Font Mono" }
+size = 16
+
